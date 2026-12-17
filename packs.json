@@ -1,0 +1,492 @@
+{
+  "schema": 1,
+  "updated": "2026-12-17",
+  "packs": [
+    {
+      "id": "hd-story",
+      "title": "Storytime HD",
+      "description": "The six chapter videos in full HD.",
+      "version": 1,
+      "quality": "1080p HD",
+      "files": [
+        {
+          "for": "/assets/g15/video/G14-V4-CHAPTER-1.mp4",
+          "path": "hd/v1/G14-V4-CHAPTER-1.mp4",
+          "bytes": 9022371,
+          "sha256": "e8f3a84631cb521bc8cbf8998c4608570f0831a4feaddf2d1b2e57ee74370779"
+        },
+        {
+          "for": "/assets/g15/video/G14-V4-CHAPTER-2.mp4",
+          "path": "hd/v1/G14-V4-CHAPTER-2.mp4",
+          "bytes": 7963805,
+          "sha256": "9254acc4f37476838040d1ead0fd9fe847b0232829d78da437d80b6fa52d23e8"
+        },
+        {
+          "for": "/assets/g15/video/G14-V4-CHAPTER-3.mp4",
+          "path": "hd/v1/G14-V4-CHAPTER-3.mp4",
+          "bytes": 8912095,
+          "sha256": "b96d5a5da8878628774f323eb7c0eb58fd4ea1c40249913e4aaccb17f7da7e46"
+        },
+        {
+          "for": "/assets/g15/video/G14-V4-CHAPTER-4.mp4",
+          "path": "hd/v1/G14-V4-CHAPTER-4.mp4",
+          "bytes": 8812977,
+          "sha256": "40dd952bd80eeca456a22c0fff5815d56544b53491915842ad6808d4f3383604"
+        },
+        {
+          "for": "/assets/g15/video/G14-V4-CHAPTER-5.mp4",
+          "path": "hd/v1/G14-V4-CHAPTER-5.mp4",
+          "bytes": 9750448,
+          "sha256": "5cff07172e2c2403b7c28fbde49e10b642b2b9aabf1e4851360a84f119d12bad"
+        },
+        {
+          "for": "/assets/g15/video/G14-V4-CHAPTER-6.mp4",
+          "path": "hd/v1/G14-V4-CHAPTER-6.mp4",
+          "bytes": 9021844,
+          "sha256": "e7bfafc45a6a2d71b5db622908895842bb496007ef08f569f18013ee83e30331"
+        }
+      ]
+    },
+    {
+      "id": "hd-heroes",
+      "title": "Heroes & falcons HD",
+      "description": "Your hero and falcon at every rank, and the welcome falcon, in full HD.",
+      "version": 1,
+      "quality": "1080p HD",
+      "files": [
+        {
+          "for": "/assets/g13/video/v1-welcome-loop.mp4",
+          "path": "hd/v1/G13-V1-WELCOME-LOOP.mp4",
+          "bytes": 3165493,
+          "sha256": "652779b4324069e8a97b78382e7716943d4fee4c0bfe0508439f30f18c61966e"
+        },
+        {
+          "for": "/assets/g13/video/v6-hero-m-idle.mp4",
+          "path": "hd/v1/G13-V6-HERO-M-IDLE.mp4",
+          "bytes": 7326193,
+          "sha256": "23438c9037c0242ef6d8ee9a9ea2f65ca5374319be3d1805865b4096dcb34053"
+        },
+        {
+          "for": "/assets/g13/video/v7-hero-f-idle.mp4",
+          "path": "hd/v1/G13-V7-HERO-F-IDLE.mp4",
+          "bytes": 3250763,
+          "sha256": "c0f23871a9f2640f54f5995345bfb5c4d1344946ac6e5325c97a866cb7990bae"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F02.mp4",
+          "path": "hd/v1/G14-V1-HERO-F02.mp4",
+          "bytes": 3754256,
+          "sha256": "e662faa13d039b6559d696de58bf85958ce259670ac4939fe97a6a9ff5fde3cc"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F03.mp4",
+          "path": "hd/v1/G14-V1-HERO-F03.mp4",
+          "bytes": 2979319,
+          "sha256": "c1f41bfb58ce4e499ed61a869d8ff37c76e3fe3ab041b819279c2c73952e2846"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F04.mp4",
+          "path": "hd/v1/G14-V1-HERO-F04.mp4",
+          "bytes": 3112329,
+          "sha256": "cdc016b54a74dfa27b26fd6a95858a2c6efc28048ade122a461a722fe1fd3058"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F05.mp4",
+          "path": "hd/v1/G14-V1-HERO-F05.mp4",
+          "bytes": 3770886,
+          "sha256": "8dfe057fd9eb55f09cdb6c83a7903e0f4faa553c1bc914e0559e7a3380a85ccb"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F06.mp4",
+          "path": "hd/v1/G14-V1-HERO-F06.mp4",
+          "bytes": 3244705,
+          "sha256": "80be71085128e1ee623a0fe35b97fdc4c58d512551c223c4427f3505023d25e0"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F07.mp4",
+          "path": "hd/v1/G14-V1-HERO-F07.mp4",
+          "bytes": 5557244,
+          "sha256": "6ef56dcba71fcc9f34f5f5bbc9a74aa844661baadf28c80341f6cc642ba0f66f"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F08.mp4",
+          "path": "hd/v1/G14-V1-HERO-F08.mp4",
+          "bytes": 3147381,
+          "sha256": "d7f985a6a263ed3ea0289528f5437261890794bd70aeb4bce550b26f674005c6"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F09.mp4",
+          "path": "hd/v1/G14-V1-HERO-F09.mp4",
+          "bytes": 3788853,
+          "sha256": "4e696e941d3ffb72ee5f35b84e473ace6390c41f0627bcfc30113cb253c80267"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F10.mp4",
+          "path": "hd/v1/G14-V1-HERO-F10.mp4",
+          "bytes": 4790226,
+          "sha256": "a44ce7f24124df63314df0133f1df9f9f0e62983c9fb00128c5968a218817b10"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-F11.mp4",
+          "path": "hd/v1/G14-V1-HERO-F11.mp4",
+          "bytes": 4316674,
+          "sha256": "717913b9cb6bd889ff31303f1ef946dda8da84f17b39d963ee4c4c92da5423a2"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M02.mp4",
+          "path": "hd/v1/G14-V1-HERO-M02.mp4",
+          "bytes": 3825654,
+          "sha256": "bfc1ffc535a8f64225786485c88342e6914316be8ed907b21bfe19ea58c23169"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M03.mp4",
+          "path": "hd/v1/G14-V1-HERO-M03.mp4",
+          "bytes": 3681088,
+          "sha256": "1a5383f660a1f7a3fb8c17d611ae498ae4333f1b29d81f9424a3b1761b1bcfcb"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M04.mp4",
+          "path": "hd/v1/G14-V1-HERO-M04.mp4",
+          "bytes": 3580123,
+          "sha256": "5b13fe6d4b5218fc98dd543b0e6919b36a5a88ec10aa427d22453b84e9a81d14"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M05.mp4",
+          "path": "hd/v1/G14-V1-HERO-M05.mp4",
+          "bytes": 4346234,
+          "sha256": "4a8e6cca9b58f2217fb40e224d071be044841d36d8b28b70dd8fa9d6069a5f4a"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M06.mp4",
+          "path": "hd/v1/G14-V1-HERO-M06.mp4",
+          "bytes": 3521884,
+          "sha256": "ca79d42e5da821e504b29729859c633497683ea05d3423a1ec2536dfdb756a7c"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M07.mp4",
+          "path": "hd/v1/G14-V1-HERO-M07.mp4",
+          "bytes": 3425326,
+          "sha256": "7d10a5d8d69452182cd24ebb7feb470d7c666f5118b46fc7205ed5438a000852"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M08.mp4",
+          "path": "hd/v1/G14-V1-HERO-M08.mp4",
+          "bytes": 3284411,
+          "sha256": "2686f4f35b9eef78f22208755bbe26f9dd1bc5f5bf4e713ece50ab41a156e766"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M09.mp4",
+          "path": "hd/v1/G14-V1-HERO-M09.mp4",
+          "bytes": 3905822,
+          "sha256": "b00ff9f3bccc10414f2e4d9425f0336f03fa6bbe1dff139bfc5c71f5344df72a"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M10.mp4",
+          "path": "hd/v1/G14-V1-HERO-M10.mp4",
+          "bytes": 4925133,
+          "sha256": "f29699a73db6a54b2e008edf817ac7277b79fe111a6f2909537df77f7a3d5712"
+        },
+        {
+          "for": "/assets/g15/video/G14-V1-HERO-M11.mp4",
+          "path": "hd/v1/G14-V1-HERO-M11.mp4",
+          "bytes": 5233899,
+          "sha256": "e847f95b3acea1a0078b88153893787c9ef1b4e1ac4a6b6f1b62ca03fac772c7"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-01.mp4",
+          "path": "hd/v1/G14-V2-FALCON-01.mp4",
+          "bytes": 3366915,
+          "sha256": "30eced39d0dfd79b37da0463df465180a69384a0dfabc2b7170c32e9f857bfb8"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-02.mp4",
+          "path": "hd/v1/G14-V2-FALCON-02.mp4",
+          "bytes": 3481707,
+          "sha256": "3f9331f1173026d2477eaf754d8e51b6a9ce25be5907b39ff27fcf7dd9989158"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-03.mp4",
+          "path": "hd/v1/G14-V2-FALCON-03.mp4",
+          "bytes": 2870983,
+          "sha256": "b1a35cf547699f1f4c6bb089a806dbdf1be6d6559247cfd6ffce8251348a03a6"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-04.mp4",
+          "path": "hd/v1/G14-V2-FALCON-04.mp4",
+          "bytes": 3256988,
+          "sha256": "3d81dd2c7f4ebc07cf1b1f4a8825d5a0f3864de3ffb7ec6e30a37872a7410cc1"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-05.mp4",
+          "path": "hd/v1/G14-V2-FALCON-05.mp4",
+          "bytes": 3110944,
+          "sha256": "d950a4d0474c5e6d3f4471d78379c61eca9e35b4eab41367df7e1aa907c1bb95"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-06.mp4",
+          "path": "hd/v1/G14-V2-FALCON-06.mp4",
+          "bytes": 3248573,
+          "sha256": "c27324f849d6306ac49d3eec8a1ebd9a6c52bf46567e97ff90f4a5bddb02269a"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-07.mp4",
+          "path": "hd/v1/G14-V2-FALCON-07.mp4",
+          "bytes": 3525916,
+          "sha256": "d4db0d6e4a08ef5fdeafa0f560cdb80d6e9d861b22267eae5d8f9bf19392c155"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-08.mp4",
+          "path": "hd/v1/G14-V2-FALCON-08.mp4",
+          "bytes": 3000748,
+          "sha256": "9d8ca242ba82e9447f0b58eb786213fce01c9077da566ecb18c2c42b1b90a497"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-09.mp4",
+          "path": "hd/v1/G14-V2-FALCON-09.mp4",
+          "bytes": 2726953,
+          "sha256": "51558d1d7327108325ccf2656c5c8f017f1bc2e69771696e26565de5151c146c"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-10.mp4",
+          "path": "hd/v1/G14-V2-FALCON-10.mp4",
+          "bytes": 3337242,
+          "sha256": "406a779fbd4344ea735f7bed079802afeed7439ff70153400ab8ca6ba5285ed6"
+        },
+        {
+          "for": "/assets/g15/video/G14-V2-FALCON-11.mp4",
+          "path": "hd/v1/G14-V2-FALCON-11.mp4",
+          "bytes": 4192476,
+          "sha256": "3758955c940cdada21fdd19693ca779af453ece56202de73ea9ab4f49417ee79"
+        }
+      ]
+    },
+    {
+      "id": "hd-rewards",
+      "title": "Rank-ups & rewards HD",
+      "description": "Evolution cut-scenes, chest, level-up and streak videos in full HD.",
+      "version": 1,
+      "quality": "1080p HD",
+      "files": [
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-01.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-01.mp4",
+          "bytes": 8141345,
+          "sha256": "4dfd46af492f4334bf2c17eb9287d23b475007d63cb6c134294e7ae28343ffbd"
+        },
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-02.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-02.mp4",
+          "bytes": 8459392,
+          "sha256": "4ac2fc33a01f344ea2cf67454455e422d9f98e5a2e1ac3d0399bc6fbcad78a60"
+        },
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-03.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-03.mp4",
+          "bytes": 9298015,
+          "sha256": "79424b052d7225483d84e9904d094a8f4ff4f5a79c1f463a67a7d1efd724ec81"
+        },
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-04.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-04.mp4",
+          "bytes": 9033615,
+          "sha256": "921126283b754547bca0b4ff2d04c5676790e85397a99a6a6af956d54a5d18c8"
+        },
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-05.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-05.mp4",
+          "bytes": 9258744,
+          "sha256": "d07fbecff975bb840d2a28d0b59a9d7767523b6997eea5210637f144598f2473"
+        },
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-06.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-06.mp4",
+          "bytes": 9536444,
+          "sha256": "35c258ed7f2d1cc8888dbf358301a3515b15a32b28ef39d73c71110c9d9919a3"
+        },
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-07.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-07.mp4",
+          "bytes": 9133658,
+          "sha256": "e124560a7356178fdede416f1d8021918f76c4c22da718a1a83bb901d164667d"
+        },
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-08.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-08.mp4",
+          "bytes": 10102024,
+          "sha256": "b7042fee3acce6903fbee7c573a6758a564d19e62941118f8dda66feabc7182a"
+        },
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-09.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-09.mp4",
+          "bytes": 10570192,
+          "sha256": "5377ab93ee4e78c8c09eeccfb2eb458c5ec73e7e8feb771dc76cd7dc7c54d0bf"
+        },
+        {
+          "for": "/assets/g15/video/G14-V3-EVOLVE-10.mp4",
+          "path": "hd/v1/G14-V3-EVOLVE-10.mp4",
+          "bytes": 11172299,
+          "sha256": "c35626bfef15903ab8a9c00b62779d0cdad55d436a7b8a0beca7936637f4406c"
+        },
+        {
+          "for": "/assets/g15/video/G14-V6-CHEST-OPEN.mp4",
+          "path": "hd/v1/G14-V6-CHEST-OPEN.mp4",
+          "bytes": 5233573,
+          "sha256": "0d1b50c38f87f4efd791fcd0bd374ea15bd600ab18a91799f093a76ce127ce5d"
+        },
+        {
+          "for": "/assets/g15/video/G14-V6-LEVELUP.mp4",
+          "path": "hd/v1/G14-V6-LEVELUP.mp4",
+          "bytes": 4243794,
+          "sha256": "ae7552239ef6503a7eea2ddf02509cff5f70a308c71d45bd9c67fd937333659c"
+        },
+        {
+          "for": "/assets/g15/video/G14-V6-STREAK.mp4",
+          "path": "hd/v1/G14-V6-STREAK.mp4",
+          "bytes": 4659650,
+          "sha256": "4851c783db5901423da362b36422c4a7a7b66a6bab8b5fd0e1bfdd8095a19297"
+        }
+      ]
+    },
+    {
+      "id": "hd-world",
+      "title": "Games & world HD",
+      "description": "Game intros, Peregrine Brain, arrows, bond and world scenes in full HD.",
+      "version": 1,
+      "quality": "1080p HD",
+      "files": [
+        {
+          "for": "/assets/g15/video/G14-V5-INTRO-BOSS.mp4",
+          "path": "hd/v1/G14-V5-INTRO-BOSS.mp4",
+          "bytes": 10615271,
+          "sha256": "7f710662bb15b939817a4fa619418b17a388274dfde8129f3e8cc3066b0d468c"
+        },
+        {
+          "for": "/assets/g15/video/G14-V5-INTRO-CHESS.mp4",
+          "path": "hd/v1/G14-V5-INTRO-CHESS.mp4",
+          "bytes": 8343302,
+          "sha256": "4484ea4ac8fb798ae0e6b06b88ca57309749b4d4adac3e7d36c9980dcade4170"
+        },
+        {
+          "for": "/assets/g15/video/G14-V5-INTRO-MATCH3.mp4",
+          "path": "hd/v1/G14-V5-INTRO-MATCH3.mp4",
+          "bytes": 10322366,
+          "sha256": "fb2f219e67304d840025985bc30c59ee9e6f574f66e8aae4840be4bb4e62bd80"
+        },
+        {
+          "for": "/assets/g15/video/G14-V5-INTRO-RUNNER.mp4",
+          "path": "hd/v1/G14-V5-INTRO-RUNNER.mp4",
+          "bytes": 9887829,
+          "sha256": "4b054d8b9066efd90cf28a7bcb2f3fc31f5cda1dbec4c89b49324db2d95285c9"
+        },
+        {
+          "for": "/assets/g15/video/G14-V5-INTRO-SIGIL.mp4",
+          "path": "hd/v1/G14-V5-INTRO-SIGIL.mp4",
+          "bytes": 10147529,
+          "sha256": "8da93c4f8d3206f85b90c7277e9e00781f1e95aa071f2ffdda1358f1e8b02620"
+        },
+        {
+          "for": "/assets/g15/video/G14-V5-INTRO-STRIKE.mp4",
+          "path": "hd/v1/G14-V5-INTRO-STRIKE.mp4",
+          "bytes": 10676729,
+          "sha256": "4f90ee68837d97936340b0109b09f7ef279c71c727836361235391bdf2252231"
+        },
+        {
+          "for": "/assets/g15/video/G15-V10-FOCUS-LOOP.mp4",
+          "path": "hd/v1/G15-V10-FOCUS-LOOP.mp4",
+          "bytes": 4238210,
+          "sha256": "990cbf4be72e5dffc9c2a843356a3a2002ad890f67ee849477a3000adeee0a2e"
+        },
+        {
+          "for": "/assets/g15/video/G15-V10-MAP.mp4",
+          "path": "hd/v1/G15-V10-MAP.mp4",
+          "bytes": 6319292,
+          "sha256": "b064d1d2f32db67d89d7bceb28a244b948a63e34b0d2de033a64420efdbf8b08"
+        },
+        {
+          "for": "/assets/g15/video/G15-V10-MERU.mp4",
+          "path": "hd/v1/G15-V10-MERU.mp4",
+          "bytes": 11396563,
+          "sha256": "e40684487187a9015b97b406f12f5f0b7a74fc27a57b729caf07ac9862422162"
+        },
+        {
+          "for": "/assets/g15/video/G15-V10-NEST-LOOP.mp4",
+          "path": "hd/v1/G15-V10-NEST-LOOP.mp4",
+          "bytes": 5197436,
+          "sha256": "421df5477740cc624922e1dca4e3d57d1c26948e4550d9e8b5ee50f3dd714ce4"
+        },
+        {
+          "for": "/assets/g15/video/G15-V10-TWIN-WORLDS.mp4",
+          "path": "hd/v1/G15-V10-TWIN-WORLDS.mp4",
+          "bytes": 10407812,
+          "sha256": "0c0412740baedbc2cf82d71ee542674702f6e101f30614d59be4b6ac803e9138"
+        },
+        {
+          "for": "/assets/g15/video/G15-V7-LOGO.mp4",
+          "path": "hd/v1/G15-V7-LOGO.mp4",
+          "bytes": 3261564,
+          "sha256": "ac76063ede5a1b1a67892055bcff6e2e4edfde13d8cce58de7376bbba9bffa4b"
+        },
+        {
+          "for": "/assets/g15/video/G15-V7-SPLASH.mp4",
+          "path": "hd/v1/G15-V7-SPLASH.mp4",
+          "bytes": 5475166,
+          "sha256": "233c52c60dc5a71bde1fe7b78bd426919848c82e6663e65efaaae9347778eef8"
+        },
+        {
+          "for": "/assets/g15/video/G15-V7-TIER-REVEAL.mp4",
+          "path": "hd/v1/G15-V7-TIER-REVEAL.mp4",
+          "bytes": 4879344,
+          "sha256": "13c630c3815bdddbaf16c4c9565af7e4b06535917dd16df224e810ed9e7f4a65"
+        },
+        {
+          "for": "/assets/g15/video/G15-V8-BRAIN-CHEER.mp4",
+          "path": "hd/v1/G15-V8-BRAIN-CHEER.mp4",
+          "bytes": 6064939,
+          "sha256": "c3ce601efa77d7a8ed4b92fa566676c9f1c95298aaa799c345d6a5e83bcb9430"
+        },
+        {
+          "for": "/assets/g15/video/G15-V8-BRAIN-IDLE.mp4",
+          "path": "hd/v1/G15-V8-BRAIN-IDLE.mp4",
+          "bytes": 2304888,
+          "sha256": "ef869ddbac9eec04aefbdb75463e7f758e043faf2332913ee14c54ab08b1787a"
+        },
+        {
+          "for": "/assets/g15/video/G15-V8-BRAIN-THINK.mp4",
+          "path": "hd/v1/G15-V8-BRAIN-THINK.mp4",
+          "bytes": 1718220,
+          "sha256": "1d1f3c2cab852829d23fb972a705257f6e774601c0322e8ab03b1d205642d9d1"
+        },
+        {
+          "for": "/assets/g15/video/G15-V9-ARROW-FOUND.mp4",
+          "path": "hd/v1/G15-V9-ARROW-FOUND.mp4",
+          "bytes": 2711251,
+          "sha256": "80b6a1dfe255bd5a9016357bf80507a656bc082bdf681378faaa9ec755d81b82"
+        },
+        {
+          "for": "/assets/g15/video/G15-V9-ARROW-RECLAIM.mp4",
+          "path": "hd/v1/G15-V9-ARROW-RECLAIM.mp4",
+          "bytes": 3137621,
+          "sha256": "2cd408720e01cdfe5bbeec37fff868ecb3266ac17677e841c360660c34b4eaef"
+        },
+        {
+          "for": "/assets/g15/video/G15-V9-BOND.mp4",
+          "path": "hd/v1/G15-V9-BOND.mp4",
+          "bytes": 5460209,
+          "sha256": "5f496d2cf30af1ab75fd8c1ffbb396f83a6226cd01c4088a6aaa37522a0263f3"
+        },
+        {
+          "for": "/assets/g15/video/G15-V9-HALL.mp4",
+          "path": "hd/v1/G15-V9-HALL.mp4",
+          "bytes": 8525407,
+          "sha256": "3f530920a1f44aa3fec9bb92ad3e7c6ef2dc47696737a73c0caa8bf233628287"
+        },
+        {
+          "for": "/assets/g15/video/G15-V9-LINEAGE.mp4",
+          "path": "hd/v1/G15-V9-LINEAGE.mp4",
+          "bytes": 4710523,
+          "sha256": "9454c151776256cde8b021e614c1ef9a9faec82f6f88b11d178ca897d7b0ccff"
+        }
+      ]
+    }
+  ]
+}
